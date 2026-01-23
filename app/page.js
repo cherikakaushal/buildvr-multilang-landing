@@ -11,11 +11,13 @@ export default function Home() {
       </p>
 
       <ul className="w3-ul w3-center" style={{ maxWidth: "400px", margin: "auto" }}>
-        <li><a href="/de">Germany (DE)</a></li>
-        <li><a href="/nl">Netherlands (NL)</a></li>
-        <li><a href="/br">Brazil (PT)</a></li>
-        <li><a href="/fr">France (FR)</a></li>
-        <li><a href="/ae">UAE (AR)</a></li>
+         <li><a href="/de">Germany (DE)</a></li>
+  <li><a href="/nl">Netherlands (NL)</a></li>
+  <li><a href="/br">Brazil (PT)</a></li>
+  <li><a href="/fr">France (FR)</a></li>
+  <li><a href="/ae">UAE (AR)</a></li>
+  <li><a href="/zh">China (ZH)</a></li>
+
       </ul>
     </div>
   );

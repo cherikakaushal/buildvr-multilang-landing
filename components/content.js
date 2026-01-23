@@ -426,3 +426,93 @@ export const aeContent = {
   testimonial4Author:
     "أليشا فيرما – مؤسسة، CraftCo",
 };
+
+
+
+export const zhContent = {
+  heroTitle: "打造沉浸式虚拟现实体验",
+  heroSubtitle:
+    "360° 视频、VR 网站和互动体验，一站式平台",
+
+  ctaWatch: "观看 VR 视频",
+  ctaCreate: "创建 VR 网站",
+  ctaPremium: "探索高级 VR",
+
+  /* Featured Tools */
+  toolsTitle: "热门 BuildVR 工具",
+
+  tool1Title: "VR 视频转换器",
+  tool1Desc:
+    "将普通视频转换为沉浸式 360° 和 VR 体验。",
+  tool1Cta: "创建 VR 视频",
+
+  tool2Title: "VRverse",
+  tool2Desc:
+    "探索并观看互动式 360° 和 VR 体验。",
+  tool2Cta: "探索 VRverse",
+
+  tool3Title: "AI 网站生成器",
+  tool3Desc:
+    "使用 AI 在几分钟内创建互动式 VR 网站。",
+  tool3Cta: "创建网站",
+
+  /* Trust stats */
+  trustTitle: "为什么团队信任 BuildVR",
+  stat1: "用户",
+  stat2: "企业",
+  stat3: "可用性",
+  stat4: "更快上线",
+
+  /* Global news */
+  newsTitle: "BuildVR 的 AI 与 VR 学习受到全球媒体关注",
+  newsSubtitle:
+    "领先的科技和商业媒体聚焦 BuildVR 的沉浸式 VR 与 AI 学习平台。",
+
+  news1:
+    "BuildVR 的 AI 平台如何改变全球企业培训。",
+  news2:
+    "沉浸式 VR 解决方案提升参与度和知识留存率。",
+  news3:
+    "BuildVR 为企业级 VR 培训树立新标准。",
+  news4:
+    "为什么越来越多企业采用 BuildVR 的 VR 学习方案。",
+  news5:
+    "CTO 选择 BuildVR 进行可扩展的沉浸式培训。",
+
+  /* Reviews */
+  reviewsTitle:
+    "深受顶级软件与 VR 评测平台信赖",
+  reviewsSubtitle:
+    "BuildVR 被认可为领先的 VR 与 AI 沉浸式培训解决方案。",
+
+  review1:
+    "在企业级 VR 解决方案和 AI 功能方面获得高度评价。",
+  review2:
+    "因易用性和强大的 VR 工具而广受好评。",
+  review3:
+    "因 VR 教育与企业创新而获得认可。",
+
+  /* Teams */
+  teamsTitle: "深受领先团队信赖",
+
+  /* Testimonials */
+  testimonialMain:
+    "BuildVR 帮助我们在短短几天内推出了互动式 3D 展厅。用户参与度提升，销售周期缩短。",
+  testimonialMainAuthor:
+    "Ritika Sharma —— NeoTech 产品市场负责人",
+
+  testimonial2:
+    "我们的学生通过虚拟实验室更容易理解复杂概念。",
+  testimonial2Author:
+    "A. Menon 博士 —— NorthBridge 大学院长",
+
+  testimonial3:
+    "客户可以远程虚拟参观我们的产品，大大加快了决策流程。",
+  testimonial3Author:
+    "Vikram Khanna —— InduMec 销售负责人",
+
+  testimonial4:
+    "使用 AI 建站工具，我们在几分钟内创建了 SEO 友好的 VR 落地页。",
+  testimonial4Author:
+    "Alisha Verma —— CraftCo 创始人",
+};
